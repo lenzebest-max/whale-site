@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lenzebest-max.github.io/whale-site/sitemap.xml
